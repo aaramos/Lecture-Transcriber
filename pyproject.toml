@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Proprietary" }
 authors = [
-  { name = "aaramos", email = "aaramos78@gmail.com" }
+  { name = "aaramos" }
 ]
 dependencies = []
 
